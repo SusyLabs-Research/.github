@@ -15,6 +15,7 @@ This organisation is where SusyLabs gives work back to the wider ecosystem: spec
 
 | Repository | What it is | Status |
 |---|---|---|
+| [pq-confidential-stark](https://github.com/SusyLabs-Research/pq-confidential-stark) | Peer-review artifacts for the paper "Post-Quantum Confidential Transactions with In-Runtime STARK Verification on a Sovereign Layer-1": the zero-knowledge constructions, verifiers, test vectors and empirical batteries | Paper public (preprint); code public |
 | [bitcoin-pq-chain-counter](../bitcoin-pq-chain-counter) | A proposal for Bitcoin in which the chain, not the wallet, keeps the signing counter of a stateful hash-based signature, so a wallet restored from its seed can never reuse a one-time key | Designed; specification, proof and simulation under review |
 
 Status words mean exactly one of: **designed**, **built**, **live**, **planned**.
