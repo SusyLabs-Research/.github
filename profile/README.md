@@ -8,6 +8,7 @@ This organisation is where SusyLabs gives work back to the wider ecosystem: spec
 
 - **Post-quantum cryptography for open networks.** Hash-based signatures, state handling for stateful signature schemes, and migration paths for existing networks, starting with Bitcoin.
 - **Verifiable claims.** Every result we publish comes with its assumptions stated, its numbers reproducible from the code in the repository, and its limits written down next to it.
+- **Machine-checked proofs.** Where a result can be formalised, the proof is in Lean 4 in the same repository, checkable with one command.
 - **Contributions upstream.** Where our work helps another project, we offer it to that project in the form its maintainers use (a BIP, a pull request, an issue, a mailing list post), and we credit the prior work it builds on.
 
 ## Repositories
