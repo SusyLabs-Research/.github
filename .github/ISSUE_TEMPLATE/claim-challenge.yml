@@ -1,0 +1,28 @@
+name: Challenge a claim
+description: A claim in a paper or README is wrong, overstated or not reproduced.
+labels: ["claim"]
+body:
+  - type: input
+    id: claim
+    attributes:
+      label: Claim
+      description: Quote the claim and give the paper section or README row (for example "Section 5.2" or "C4").
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it does not hold
+      description: Your argument, counter-example or better bound.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How to reproduce
+      description: Exact commands, commit hash, and your output.
+  - type: input
+    id: credit
+    attributes:
+      label: Credit
+      description: The name to credit in the revision notes if confirmed (leave blank to stay anonymous).

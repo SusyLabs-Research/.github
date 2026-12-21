@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security-sensitive finding
+    url: mailto:research@susylabs.com
+    about: Anything that could put a deployed system or its users at risk. Please email, do not open a public issue.
+  - name: All SusyLabs papers
+    url: https://susylabs.com/research
+    about: The research index, with every paper and its status.
