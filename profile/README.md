@@ -17,7 +17,7 @@ Research index: **[susylabs.com/research](https://susylabs.com/research)**
 |---|---|---|---|
 | [Post-Quantum Confidential Transactions with In-Runtime STARK Verification on a Sovereign Layer-1](https://susylabs.com/papers/pq-confidential-stark) | 2.1.0 (archive 2.1.1) | [10.5281/zenodo.25493428](https://doi.org/10.5281/zenodo.25493428) | [pq-confidential-stark](https://github.com/SusyLabs-Research/pq-confidential-stark): constructions, verifiers, test vectors, empirical batteries (Rust) |
 | [Toward Statistical Zero-Knowledge for Masked-Trace STARKs: A Proof Roadmap and the Plonky3 Construction](https://susylabs.com/papers/masked-trace-stark-zk-roadmap) | revised 9 Dec 2026 | [10.5281/zenodo.25493445](https://doi.org/10.5281/zenodo.25493445) | [masked-trace-stark-zk](https://github.com/SusyLabs-Research/masked-trace-stark-zk): sampler bias, epsilon terms, margin arithmetic, citation check (Python) |
-| [Variational Quantum Eigensolver Puzzles as Verifiable Useful-Work](https://susylabs.com/papers/vqe-useful-work-consensus) | revised Dec 2026 | to follow | artefacts to be published |
+| [Variational Quantum Eigensolver Puzzles as Verifiable Useful-Work](https://susylabs.com/papers/vqe-useful-work-consensus) | revised Dec 2026 | to follow (archive not yet switched on) | [vqe-useful-work](https://github.com/SusyLabs-Research/vqe-useful-work): independent re-implementation of the puzzle size, retarget and emission figures (Python) |
 
 Each paper also carries dated notes of 21 Dec 2026 on susylabs.com. Each repository mirrors the
 current text in `PAPER.md`.
@@ -32,8 +32,8 @@ Only figures that a script in the repository recomputes. Each is the paper's own
 | Masking-path margin B - (Q + ood) | 62 - (42 + 6) = 14 (old count gave 18) | masked-trace-stark-zk, 3 (milestone M1) | `cd masking && cargo test --release masking_margin`; `python3 -m unittest discover -s tests` |
 | Sampler bias of `rand_felt()` per element (total variation) | 0.9999999995 x 2^-32 | masked-trace-stark-zk, 4.2 (L2) | `python3 evidence/sampler_bias.py` |
 | Union-bound epsilon, opening / transfer | 1.73e-7 / 8.95e-7 | masked-trace-stark-zk, 4.2 (L2) | `python3 evidence/sampler_bias.py` |
-| VQE puzzle state size at 8 qubits | 256 complex amplitudes, 4,096 bytes | vqe-useful-work, 2.1 and 3 | `python3 -m unittest discover -s tests` (artefacts to be published) |
-| Golden-ratio emission, era 0 reward and long-run sum | 15.27 QBC; about 618.6 million QBC before premine | vqe-useful-work, 5 | `python3 evidence/emission_table.py` (artefacts to be published) |
+| VQE puzzle state size at 8 qubits | 256 complex amplitudes, 4,096 bytes | vqe-useful-work, 2.1 and 3 | `python3 -m unittest discover -s tests` |
+| Golden-ratio emission, era 0 reward and long-run sum | 15.27 QBC; about 618.6 million QBC before premine | vqe-useful-work, 5 | `python3 evidence/emission_table.py` |
 
 None of these is a security proof. Each paper states what its figures do and do not establish.
 
