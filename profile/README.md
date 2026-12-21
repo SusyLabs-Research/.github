@@ -17,7 +17,7 @@ Research index: **[susylabs.com/research](https://susylabs.com/research)**
 |---|---|---|---|
 | [Post-Quantum Confidential Transactions with In-Runtime STARK Verification on a Sovereign Layer-1](https://susylabs.com/papers/pq-confidential-stark) | 2.1.0 (archive 2.1.1) | [10.5281/zenodo.25493428](https://doi.org/10.5281/zenodo.25493428) | [pq-confidential-stark](https://github.com/SusyLabs-Research/pq-confidential-stark): constructions, verifiers, test vectors, empirical batteries (Rust) |
 | [Toward Statistical Zero-Knowledge for Masked-Trace STARKs: A Proof Roadmap and the Plonky3 Construction](https://susylabs.com/papers/masked-trace-stark-zk-roadmap) | revised 9 Dec 2026 | [10.5281/zenodo.25493445](https://doi.org/10.5281/zenodo.25493445) | [masked-trace-stark-zk](https://github.com/SusyLabs-Research/masked-trace-stark-zk): sampler bias, epsilon terms, margin arithmetic, citation check (Python) |
-| [Variational Quantum Eigensolver Puzzles as Verifiable Useful-Work](https://susylabs.com/papers/vqe-useful-work-consensus) | revised Dec 2026 | to follow (archive not yet switched on) | [vqe-useful-work](https://github.com/SusyLabs-Research/vqe-useful-work): independent re-implementation of the puzzle size, retarget and emission figures (Python) |
+| [Variational Quantum Eigensolver Puzzles as Verifiable Useful-Work](https://susylabs.com/papers/vqe-useful-work-consensus) | revised Dec 2026 | [10.5281/zenodo.25502678](https://doi.org/10.5281/zenodo.25502678) | [vqe-useful-work](https://github.com/SusyLabs-Research/vqe-useful-work): independent re-implementation of the puzzle size, retarget and emission figures (Python) |
 
 Each paper also carries dated notes of 21 Dec 2026 on susylabs.com. Each repository mirrors the
 current text in `PAPER.md`.
