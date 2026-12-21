@@ -47,7 +47,7 @@ Status words mean exactly one of **live**, **built**, **designed**, **planned**,
 ## Contact
 
 - Research questions and reviews: research@susylabs.com
-- Security-sensitive findings: security@susylabs.com (please do not open a public issue)
+- Security-sensitive findings: research@susylabs.com (please do not open a public issue)
 - Website: [susylabs.com](https://susylabs.com)
 
 SusyLabs Pty Ltd, Gold Coast, Australia.
