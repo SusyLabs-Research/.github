@@ -47,7 +47,7 @@ Status words mean exactly one of **live**, **built**, **designed**, **planned**,
 | QVM, the network's virtual machine | live | Live on the QBC network for internal use. QBC is the network's only currency unit. |
 | Post-quantum confidential transactions, version 2 | built | Built and tested in `pq-confidential-stark`; not live on the QBC network. Hiding is evidenced, not formally proven. |
 | Statistical zero-knowledge proof for masked-trace STARKs | designed | A roadmap; only the first milestone exists. Closing the proof needs an external cryptographer. |
-| Attesva, evidence receipts for what an AI did | built | Private preview. Not a public service yet. |
+| Attesva, evidence receipts for what an AI did | designed | In build. Only the website is live. The product is not publicly available yet. |
 | Post-quantum research for Bitcoin | designed | In internal review and not published. Nothing here is a proposal to the Bitcoin community. |
 | Q-CORE Omega, Velqorah | built, designed | Confidential research programmes. No technical information is published. |
 
